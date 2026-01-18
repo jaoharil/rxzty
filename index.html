@@ -41,9 +41,13 @@
     </div>
 
     <script type="text/javascript">
+      let audio;
+
       function play() {
-        var audio = new Audio('https://sndup.net/tqdx/d');
-        audio.play();
+        audio = new Audio('https://cdn.pixabay.com/audio/2023/03/16/audio_4c8c6b9c0c.mp3');
+        audio.loop = true;
+        audio.volume = 0.7;
+        audio.play().catch(() => {});
       }
 
       const swals = Swal.mixin({
